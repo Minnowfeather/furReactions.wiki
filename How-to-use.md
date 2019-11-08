@@ -1,1 +1,0 @@
-Call `,<name of image w/o file extension>`
